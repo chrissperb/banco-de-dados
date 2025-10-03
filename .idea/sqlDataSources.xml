@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DdlMappings">
+    <mapping uuid="a28b4d37-9e0f-4310-bdcf-bdb5a0ee05ee" name="e-commerce Mapping">
+      <data-sources db="601892b7-ffe1-43d4-949e-de15afa57c8e" ddl="bfb9d3c3-720b-49dd-8369-2bf0005ee031" />
+      <scope>
+        <node kind="database" negative="1" />
+      </scope>
+    </mapping>
+  </component>
+</project>

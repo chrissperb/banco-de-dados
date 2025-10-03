@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/consultas-analiticas.sql" value="c4d23aa1-41c9-4094-81e8-36a0171a4142" />
+    <file url="file://$PROJECT_DIR$/criacao-tabelas.sql" value="c4d23aa1-41c9-4094-81e8-36a0171a4142" />
+    <file url="file://$PROJECT_DIR$/manipulacao-tabelas.sql" value="c4d23aa1-41c9-4094-81e8-36a0171a4142" />
+  </component>
+</project>
